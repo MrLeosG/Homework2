@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build hw02",
+      "type": "shell",
+      "command": "cmd.exe",
+      "args": [
+        "/c",
+        "if not exist build mkdir build && cl.exe /Zi /EHsc /nologo main.cpp question.cpp /Fe:build\\app.exe"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": ["$msCompile"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
