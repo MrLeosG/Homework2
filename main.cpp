@@ -14,6 +14,6 @@ int main()
     std::string country;
     std::getline(std::cin, country);
 
-    std::cout << "I've heard great things about" << country << "!\n";
+    std::cout << "I've heard great things about "  << country << "!\n";
     return 0;
 }
